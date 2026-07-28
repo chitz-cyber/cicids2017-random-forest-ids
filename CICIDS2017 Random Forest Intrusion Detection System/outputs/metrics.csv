@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1_score,roc_auc,model_path,model_handoff_path,predictions_path,target_column,random_state,test_size
+0.9977366604424829,0.9959726842934687,0.9970201577563541,0.9964961457603364,0.9998427884818176,C:\Users\pkart\OneDrive\Desktop\Assignment2\models\random_forest_cicids.pkl,C:\Users\pkart\OneDrive\Desktop\Assignment2\models\random_forest_model.pkl,C:\Users\pkart\OneDrive\Desktop\Assignment2\outputs\test_predictions.csv,Binary_Label,42,0.2
